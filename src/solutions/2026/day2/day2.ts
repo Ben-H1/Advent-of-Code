@@ -5,7 +5,7 @@ import { part1Solution, part2Solution } from './solutions';
 
 export const day2: Day = {
     title: 'Day 2: Fulminating Farmland',
-    stars: 1,
+    stars: 2,
     part1: {
         description: part1Description,
         solution: part1Solution,
